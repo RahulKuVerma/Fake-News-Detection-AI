@@ -1,0 +1,10 @@
+Flask
+scikit-learn
+numpy
+pandas
+joblib
+langdetect
+matplotlib
+nltk
+scipy
+threadpoolctl

@@ -1,0 +1,11 @@
+{
+    "model_name":"Logistic Regression",
+    "vectorizer":"TF-IDF",
+    "dataset":"Fake.csv + True.csv",
+    "language":"English",
+    "version":"2.0",
+    "accuracy":98.54,
+    "ngram":[1,2],
+    "max_features":50000,
+    "created":"2026-07-18"
+}

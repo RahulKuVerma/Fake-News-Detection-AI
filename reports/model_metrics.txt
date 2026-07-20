@@ -1,0 +1,19 @@
+============================================================
+FAKE NEWS DETECTION MODEL REPORT
+============================================================
+
+Training Samples : 35918
+Testing Samples  : 8980
+
+Accuracy : 99.35%
+
+Classification Report
+
+              precision    recall  f1-score   support
+
+        Fake       1.00      0.99      0.99      4696
+        Real       0.99      1.00      0.99      4284
+
+    accuracy                           0.99      8980
+   macro avg       0.99      0.99      0.99      8980
+weighted avg       0.99      0.99      0.99      8980

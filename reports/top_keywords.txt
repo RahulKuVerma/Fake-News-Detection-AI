@@ -1,0 +1,50 @@
+============================================================
+TOP REAL NEWS WORDS
+============================================================
+
+year                      3.6180
+president barack          3.8239
+comment                   3.8827
+told reuters              3.9073
+york reuters              3.9715
+minister                  4.3328
+monday                    4.5911
+republican                4.6865
+nov                       4.8137
+said statement            4.8445
+friday                    5.0965
+reuters president         5.4359
+thursday                  5.4725
+tuesday                   5.8525
+washington                6.1477
+wednesday                 6.2895
+president donald          6.8968
+washington reuters        12.1119
+said                      16.5801
+reuters                   31.4611
+
+
+============================================================
+TOP FAKE NEWS WORDS
+============================================================
+
+video                     -12.0509
+image                     -8.3277
+just                      -7.7923
+obama                     -6.8948
+gop                       -6.5009
+president trump           -6.3563
+america                   -5.5940
+images                    -5.4917
+hillary                   -5.4620
+breaking                  -5.2208
+watch                     -4.7017
+mr                        -4.3842
+president obama           -4.2776
+like                      -4.2169
+american                  -4.1125
+wire                      -4.1060
+sen                       -4.0467
+rep                       -3.8914
+didn                      -3.8715
+isn                       -3.7689
